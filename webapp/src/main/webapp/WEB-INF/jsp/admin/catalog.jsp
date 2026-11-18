@@ -650,7 +650,7 @@
                                 data-model-name="<c:out value='${request.modelName}'/>">
                                 <td class="py-3 pr-4">
                                     <c:choose>
-                                        <c:when test="${request.brandId}">
+                                        <c:when test="${request.type.name() == 'NEW_BRAND'}">
                                             <paw:badge text="${requestNewBrandType}" classname="text-amber-700 bg-amber-100" size="sm"/>
                                         </c:when>
                                         <c:otherwise>
